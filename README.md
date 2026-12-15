@@ -201,6 +201,7 @@ The workspace can display live progress during directory scanning and static ana
 
 ---
 
+
 ## How It Works
 
 STRATA combines source scanning, lexical analysis, graph algorithms, static security checks, and local persistence.
@@ -225,6 +226,7 @@ flowchart TD
     L --> M
     M --> N["Interactive STRATA Workspace"]
 ```
+
 
 ### Processing Pipeline
 
