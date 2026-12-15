@@ -100,6 +100,7 @@ The simulator provides:
 - Reach percentage
 - Impacted lines of code
 
+
 The result is an interactive representation of potential change impact across a codebase.
 
 ### 04. Static Security Intelligence
